@@ -66,18 +66,18 @@
 -----------------------
 ## 戀人
 ### **隊伍: 好人陣營 或 狼人陣營**
-The 戀人 are two players who are linked together.\
-These two players get picked randomly between Crewmates and Impostors.\
-They gain the primary objective to stay alive together.\
-If they are both among the last 3 players, they win.\
-In order to so, they gain access to a private chat, only visible by them in between meetings.\
-However, they can also win with their respective team, hence why the 戀人 do not know the role of the other lover.
+戀人是兩位共同進退的玩家\
+兩位戀人玩家會在狼人陣營和好人陣營之間隨機抽出\
+戀人的主要目標就是共同存活下來\
+如果場上只剩下三人而戀人共同存活，則戀人獲勝\
+他們在遊戲途中可以利用僅有戀人雙方看到的私人聊天室互通消息\
+然而戀人也能夠以各自的陣營作為勝利條件，因此戀人不會知道對方所在陣營
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 戀人 | The 百分比 probability of the 戀人 appearing | 百分比 | 0% |
-| 戀人雙死 | Whether the other Lover automatically dies if the other does | 開關 | 開 |
+| 戀人 | 戀人出現的概率| 百分比 | 0% |
+| 戀人雙死 | 是否其中一方死亡時，戀人將同時死亡 | 開關 | 開 |
 
 -----------------------
 ## 警長
