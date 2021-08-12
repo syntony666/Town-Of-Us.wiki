@@ -15,12 +15,12 @@
 
 **中立陣營**
 
-- [小丑](#jester)
-- [身分小偷](#shifter)
-- [小故障](#the-glitch)
-- [暴民](#executioner)
-- [縱火犯](#arsonist)
-- [怨靈](#phantom)
+- [小丑](#小丑)
+- [身分小偷](#身分小偷)
+- [小故障](#小故障)
+- [暴民](#暴民)
+- [縱火犯](#縱火犯)
+- [怨靈](#怨靈)
 
 **狼人陣營**
 
@@ -256,95 +256,96 @@
 | 復活開始時目標遺體消失 | 利他主義者復活期間目標遺體是否消失 | 開關 | 關 |
 
 -----------------------
-# Neutral Roles
-## Jester
+# 中立陣營
+## 小丑
 ### 隊伍: 中立陣營
-The Jester is a Neutral role with its own win condition.\
-If they are voted out after a meeting, the game finishes and they win.\
-However, the Jester does not win if the Crewmates, Impostors or another Neutral role wins.
+小丑是一名在會議中擁有特殊勝利條件的中立角色\
+如果小丑在會議投票階段被踢出，遊戲將直接完結並小丑獲勝\
+然而小丑在好人、狼人或其他中立角色獲勝時小丑不會獲勝
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Jester | The 百分比 probability of the Jester appearing | 百分比 | 0% |
+| 小丑 | 小丑出現的概率 | 百分比 | 0% |
 
 -----------------------
-## Shifter
+## 身分小偷
 ### 隊伍: 中立陣營
-The Shifter is a Neutral role with no win condition.\
-They have zero tasks and are essentially roleless.\
-However, they can swap roles with other players.\
-Swapping roles with a custom role gives the Shifter their role and tasks and turns the other player into a Crewmate.\
-Swapping roles with a Crewmate swaps tasks.\
-Swapping roles with an Impostor fails and kills the Shifter.
+身份小偷是一名沒有任何勝利條件的中立角色\
+身份小偷沒有任何任務並且基本上沒有任何作用\
+然而身份小偷能夠與其他玩家轉換角色身份\
+偷取一名有身份的玩家身份時，身份小偷能夠獲得該玩家的身份並使該玩家轉變成為一般船員\
+偷取一名一般船員的玩家身份時，身份小偷將獲得該玩家的任務\
+偷取一名狼人陣營的玩家身份時，身份小偷會偷取失敗並被殺死
+
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Shifter | The 百分比 probability of the Shifter appearing | 百分比 | 0% |
-| Shifter Cooldown | The cooldown on the Shifter's Shift button | 時間 | 30s |
-| Who gets the Shifter role on Shift | Who will receive the Shifter role upon getting Shifted into | Non-Impostors / Regular Crewmates / Nobody | Non-Impostors |
+| 身分小偷 | 身分小偷出現的概率 | 百分比 | 0% |
+| 轉職冷卻時間 | 身份小偷技能冷卻時間 | 時間 | 30s |
+| 被轉職後，誰能成為身份小偷 |被轉職後，誰將會轉換成為身份小偷 | 非狼人陣營 / 一般船員 / 沒有人 | 非狼人陣營 |
 
 -----------------------
-## The Glitch
+## 小故障
 ### 隊伍: 中立陣營
 
-The Glitch is a Neutral role with its own win condition.\
-The Glitch's aim is to kill __everyone__ and be the last person standing.\
-The Glitch can Hack players, resulting in them being unable to report bodies and do tasks.\
-Hacking prevents the hacked player from doing anything but walk around the map.\
-The Glitch can Mimic someone, which results in them looking exactly like the other person.
+小故障是一名通過殺人達成特殊勝利條件的中立角色\
+小故障的勝利目標為殺死__所有人__以成為場上唯一存活的人\
+小故障能夠干擾玩家，使該玩家不能回報屍體以及完成任務\
+迫使目標玩家只能在地圖上移動而不能執行其他行動\
+小故障同時能夠模仿成為其他玩家，使小故障的外貌變成與該玩家一致
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| The Glitch | The 百分比 probability of The Glitch appearing | 百分比 | 0% |
-| Mimic Cooldown | The cooldown of The Glitch's Mimic button | 時間 | 30s |
-| Mimic Duration | How long The Glitch can Mimic a player | 時間 | 10s |
-| Hack Cooldown | The cooldown of The Glitch's Hack button | 時間 | 30s |
-| Hack Duration | How long The Glitch can Hack a player | 時間 | 10s |
-| Glitch Kill Cooldown | The cooldown of the Glitch's Kill button | 時間 | 30s |
-| Initial Glitch Kill Cooldown | The cooldown of The Glitch's Kill button at the start of a game | 時間 | 10s |
-| Glitch Hack Distance | How far away The Glitch can Hack someone from | Short / Normal / Long | Short |
+| 小故障 | 小故障出現的概率 | 百分比 | 0% |
+| 模仿冷卻時間 | 小故障模仿技能的冷卻時間 | 時間 | 30s |
+| 模仿維持時間 |小故障模仿其他玩家外貌的持續時間 | 時間 | 10s |
+| 干擾冷卻時間 | 小故障幹擾技能的冷卻時間 | 時間 | 30s |
+| 干擾維持時間 | 目標玩家受到干擾影響的持續時間 | 時間 | 10s |
+| 小故障擊殺冷卻時間 | 小故障擊殺的冷卻時間 | 時間 | 30s |
+| 開場時小故障擊殺冷卻時間 | 遊戲開始時小故障擊殺的冷卻時間 | 時間 | 10s |
+| 小故障干擾距離 | 小故障干擾玩家的相隔距離長度 | 短 / 普通 / 長 | 短 |
 
 -----------------------
-## Executioner
+## 暴民
 ### 隊伍: 中立陣營
 
-The Executioner is a Neutral role with its own win condition.\
-Their goal is to vote out a player, specified in the beginning of a game.\
-If that player gets voted out, they win the game.
+暴民是一名在會議中擁有特殊勝利條件的中立角色\
+暴民的勝利條件為將指定玩家投票踢出，指定玩家會在遊戲一開始時得知\
+如果指定玩家在投票階段被踢出，暴民直接獲勝
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Executioner | The 百分比 probability of the Executioner appearing | 百分比 | 0% |
-| Executioner becomes on Target Dead | Which role the Executioner becomes when their target dies | Crewmate / Jester | Crewmate |
+| 暴民 | 暴民出現的概率 | 百分比 | 0% |
+| 暴民目標死亡後轉職角色為 | 當指定玩家死亡後，暴民轉職角色為| 一般船員 / 小丑 | 一般船員 |
 
 -----------------------
-## Arsonist
+## 縱火犯
 ### 隊伍: 中立陣營
 
-The Arsonist is a Neutral role with its own win condition.\
-They have the ability to douse other players with gasoline.\
-Once they have doused every player remaining, they can Ignite everyone at once.\
-Upon Igniting every player, they win the game.
+縱火犯是一名通過點燃達成特殊勝利條件的中立角色\
+縱火犯能夠向每位玩家潑灑汽油.\
+當場上所有其他玩家都被淋上汽油的時候，縱火犯能夠同時點燃所有人\
+成功點燃所有人時，縱火犯獲得勝利
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Arsonist | The 百分比 probability of the Arsonist appearing | 百分比 | 0% |
-| Douse Cooldown | The cooldown of the Arsonist's Douse button | 時間 | 25s |
-| Game keeps going so long as Arsonist is alive | Whether the game keeps going while the Arsonist remains | 開關 | 關 |
+| 縱火犯 | 縱火犯出現的概率 | 百分比 | 0% |
+| 潑油冷卻時間 | 縱火犯潑灑汽油的冷卻時間 | 時間 | 25s |
+| 縱火犯存活時遊戲是否繼續 | 當縱火犯依然存活在場上時，遊戲是否繼續 | 開關 | 關 |
 
 -----------------------
-## Phantom
+## 怨靈
 ### 隊伍: 中立陣營
 
-The Phantom is a Neutral role with its own win condition.\
-They become half-invisible when they die and has to complete all their tasks without getting caught.
+怨靈是一名死亡後擁有特殊勝利條件的中立角色\
+怨靈死後會變成半隱形狀態並需在不被發現的情況下完成所有任務
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Phantom | The 百分比 probability of the Phantom appearing | 百分比 | 0% |
+| 怨靈 | 怨靈出現的概率 | 百分比 | 0% |
 
 -----------------------
 # Impostor Roles
