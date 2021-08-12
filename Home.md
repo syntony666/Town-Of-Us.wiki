@@ -529,14 +529,14 @@
 # 自訂義遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 通訊偽裝 | Whether everyone becomes camouflaged when Comms are sabotaged | 開關 | 關 |
-| 會議偽裝 | Whether everyone is camouflaged during meetings while Comms are sabotaged | 開關 | 關 |
-| 狼人可以看到同隊成員角色 | Whether Impostors are able to see which Impostor roles their teammates have | 開關 | 關 |
-| 死亡後可以看到所有人的角色 | Whether dead players are able to see the roles of everyone else | 開關 | 關 |
-| 狼人角色最大生成數 | The maximum 數值 of custom Impostor roles a game can have | 數值 | 1 |
-| 中立角色最大生成數 | The maximum 數值 of Neutral roles a game can have | 數值 | 1 |
-| 角色顯示在暱稱下方 | Whether your own role appears under your 名稱 | 開關 | 開 |
-| 完全原版生成機率 | The 百分比 probability of a vanilla Among Us game happening | 百分比 | 0% |
+| 通訊偽裝 | 通訊被破壞時所有人會顯示為灰色 | 開關 | 關 |
+| 會議偽裝 | 通訊被破壞時所有人在緊急會議中會顯示為灰色| 開關 | 關 |
+| 狼人可以看到同隊成員角色 | 狼人是否能夠看見同隊成員的角色身份 | 開關 | 關 |
+| 死亡後可以看到所有人的角色 | 玩家死亡後是否能否可以看到其他玩家的角色身份 | 開關 | 關 |
+| 狼人角色最大生成數 | 一場遊戲內最大可以生成的狼人角色數目 | 數值 | 1 |
+| 中立角色最大生成數 | 一場遊戲內最大可以生成的中立角色數目 | 數值 | 1 |
+| 角色顯示在暱稱下方 |你的角色身份是否顯示在玩家名字下方 | 開關 | 開 |
+| 完全原版生成機率 | 生成完全原版among us的概率 | 百分比 | 0% |
 
 -----------------------
 # Extras
