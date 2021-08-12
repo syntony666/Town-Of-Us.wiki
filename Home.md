@@ -41,7 +41,7 @@
 - [決勝者](#決勝者)
 - [醉漢](#醉漢)
 - [巨人](#巨人)
-- [會議主持人](#button-barry)
+- [會議主持人](#會議主持人)
 
 
 
@@ -458,72 +458,72 @@
 
 -----------------------
 
-# Modifiers
-Modifiers are added on top of players' roles.
+# 附加技能
+附加技能是玩家身份以外的額外能力
 ## 火把
-### **Applied to: Crewmates**
-The 火把's vision doesn't get reduced when the lights are sabotaged.
+### **隊伍: 好人陣營**
+擁有火把的玩家不受燈光破壞所影響
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 火把 | The 百分比 probability of the 火把 appearing | 百分比 | 0% |
+| 火把 | 火把出現的概率 | 百分比 | 0% |
 
 -----------------------
 ## 感染者
-### **Applied to: Crewmates**
-Killing the 感染者 triples the killer's Kill cooldown.
+### **隊伍: 好人陣營**
+殺死感染者時會令狼人擊殺冷卻時間變為三倍
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 感染者 | The 百分比 probability of the 感染者 appearing | 百分比 | 0% |
+| 感染者 | 感染出現的概率 | 百分比 | 0% |
 
 -----------------------
 ## 速行俠
-### **Applied to: All**
-The 速行俠 travels at twice the speed of a normal player.
+### **隊伍: 所有陣營**
+速行俠移動速度為一般玩家的兩倍
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 速行俠 | The 百分比 probability of the 速行俠 appearing | 百分比 | 0% |
+| 速行俠 | 速行俠出現的概率 | 百分比 | 0% |
 
 -----------------------
 ## 決勝者
-### **Applied to: All**
-If any vote is a draw, the 決勝者's vote will go through.\
-If they voted another player, they will get voted out.\
-If the 決勝者 is the 市長, it applies to the 市長's __first__ vote.
+### **隊伍: 所有陣營**
+當投票階段出現平票情況時，會由決勝者的投票決定結果\
+決勝者選擇的玩家會被踢走\
+當決勝者為市長時，則由是投下的__第一票__決定.
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 決勝者 | The 百分比 probability of the 決勝者 appearing | 百分比 | 0% |
+| 決勝者 | 決勝者出現的概率 | 百分比 | 0% |
 
 -----------------------
 ## 醉漢
-### **Applied to: All**
-The 醉漢's controls are inverted.
+### **隊伍: 所有陣營**
+控制醉漢時會顛倒控制
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 醉漢 | The 百分比 probability of the 醉漢 appearing | 百分比 | 0% |
+| 醉漢 | 醉漢出現的概率 | 百分比 | 0% |
 
 -----------------------
 ## 巨人
-### **Applied to: All**
-The 巨人 is a gigantic Crewmate, that has a decreased walk speed.
+### **隊伍: 所有陣營**
+巨人身材巨大，走路變得非常緩慢
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 巨人 | The 百分比 probability of the 巨人 appearing | 百分比 | 0% |
+| 巨人 | 巨人出現的概率 | 百分比 | 0% |
 
 -----------------------
 ## 會議主持人
-### **Applied to: All**
-會議主持人 has the ability to call a meeting from anywhere on the map, even during sabotages.
-They have the same amount of meetings as a regular player.
+### **隊伍: 所有陣營**
+會議主持人能夠從任何地方、任何時間召集緊急會議，即使破壞期間依然能夠發動
+會議主持人能夠發動會議的次數與一般玩家相同
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 會議主持人 | The 百分比 probability of 會議主持人 appearing | 百分比 | 0% |
+| 會議主持人 | 會議主持人出現的概率 | 百分比 | 0% |
 
 -----------------------
 # 自訂義遊戲設定
