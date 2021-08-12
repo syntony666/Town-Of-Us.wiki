@@ -47,21 +47,21 @@
 
 
 -----------------------
-# Roles
+# 職業身份
 # 好人陣營
 ## 市長
 ### **隊伍: 好人陣營**
-The 市長 is a Crewmate that can vote multiple 時間s.\
-The 市長 has a Vote Bank, which is the 數值 of 時間s they can vote.\
-They have the option to abstain their vote during a meeting, adding that vote to the Vote Bank.\
-As long as not everyone has voted, the 市長 can use as many votes from their Vote Bank as they please.
+市長是一名可以多次投票的船員\
+市長擁有一個選票庫代表市長可以多投的票數\
+市長可以選擇在會議期間棄票並將該票加到選票庫內\
+直到全部人完成投票之前，市長可以隨意使用選票庫中的票數
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 市長 | The 百分比 probability of the 市長 appearing | 百分比 | 0% |
-| 市長起始選票庫票數 | The 數值 of votes in the Vote Bank at the start of a game | 數值 | 1 |
-| 市長匿名投票 | Whether the 市長's extra votes will show up anonymously | 開關 | 關 |
+| 市長 | 市長出現的概率 | 百分比 | 0% |
+| 市長起始選票庫票數 | 遊戲開始時選票庫內的起始票數| 數值 | 1 |
+| 市長匿名投票 | 市長的額外投票會否匿名顯示 | 開關 | 關 |
 
 -----------------------
 ## 戀人
