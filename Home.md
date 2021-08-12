@@ -539,12 +539,12 @@
 | 完全原版生成機率 | 生成完全原版among us的概率 | 百分比 | 0% |
 
 -----------------------
-# Extras
-## New Colors!
-New colors are added for crewmates to pick from: watermelon, chocolate, sky blue, beige, hot pink, turquoise and lilac.
-## Rainbow Color!
-A rainbow color has also been added. Anyone who equips this color will constantly switch between the colors of the rainbow.
-## Custom Hats!
-Custom hats have been added, made by some very talented artists. These are mostly hats for streamers.
+# 額外內容
+## 新顏色!
+增加了新的顏色供船員們挑選：西瓜色、巧克力色、天藍色、米色、熱粉色、綠松石色和丁香色
+## 彩虹!
+還增加了一種彩虹色 任何裝備了彩虹的人都會在彩虹的顏色之間不斷切換
+## 自訂義帽子!
+已經增加了自訂義的帽子，由一些非常有才華的藝術家製作 主要是直播主的帽子
 
 
