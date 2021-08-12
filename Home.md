@@ -348,113 +348,113 @@
 | 怨靈 | 怨靈出現的概率 | 百分比 | 0% |
 
 -----------------------
-# Impostor Roles
-## Janitor
+# 狼人陣營
+## 看門人
 ### 隊伍: 狼人陣營
-The Janitor is an Impostor that can clean up bodies.\
-Both their Kill and Clean ability have a shared cooldown, meaning they have to choose which one they want to use.
+看門人是一名能夠清理屍體的狼人角色\
+由於開門人擊殺清理技能共享冷卻時間，意味著看門人要在兩者之間選擇
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Janitor | The 百分比 probability of the Janitor appearing | 百分比 | 0% |
+| 看門人 | 看門人出現的概率 | 百分比 | 0% |
 
 -----------------------
-## Morphling
+## 百變怪
 ### 隊伍: 狼人陣營
 
-The Morphling is an Impostor that can Morph into another player.\
-At the beginning of the game and after every meeting, they can choose someone to Sample.\
-They can then Morph into that person at any 時間 for a limited amount of 時間.\
-To balance the role, they can't vent.
+百變怪是一位能夠變身成為其他玩家的狼人角色\
+在遊戲一開始以及每次會議之後，百變怪能夠選擇一名目標採樣\
+其後他們能夠在任何時候短暫變身成為先前目標的玩家\
+為遊戲平衡，百變怪不能使用通風口
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Morphling | The 百分比 probability of the Morphling appearing | 百分比 | 0% |
-| Morph Cooldown | The cooldown of the Morphling's Morph button | 時間 | 25s |
-| Morph Duration | How long the Morph lasts for | 時間 | 10s |
+| 百變怪 | 百變怪出現的概率 | 百分比 | 0% |
+| 變身冷卻時間 | 變身的冷卻時間 | 時間 | 25s |
+| 變身維持時間 | 變身的持續時間 | 時間 | 10s |
 
 -----------------------
-## Camouflager
+## 魔術師
 ### 隊伍: 狼人陣營
 
-The Camouflager is an Impostor that can turn everyone into colorless characters.\
-Everyone then goes grey for a certain period of 時間, along with their 名稱s disappearing, making them become unrecognizable.
+魔術師是一名能夠將所有玩家轉變成無顏色的狼人角色\
+在一段時間內所有玩家會變成灰色並隱藏名字，使玩家之間難以分辨
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Camouflager | The 百分比 probability of the Camouflager appearing | 百分比 | 0% |
-| Camouflage Cooldown | The cooldown of the Camouflager's Camouflage button | 時間 | 25s |
-| Camouflage Duration | How long the Camouflage lasts for | 時間 | 10s |
+| 魔術師 | 魔術師出現的概率 | 百分比 | 0% |
+| 偽裝冷卻時間 | 偽裝的冷卻時間 | 時間 | 25s |
+| 偽裝維持時間 | 偽裝的持續時間 | 時間 | 10s |
 
 -----------------------
-## Miner
+## 礦工
 ### 隊伍: 狼人陣營
 
-The Miner is an Impostor that can create new vents.\
-These vents only connect to each other, forming a new passway.
+礦工是一名能夠創造新通風管的狼人角色\
+礦工創造的通風管只能連接同為礦工創造的通風管，建立新的通道
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Miner | The 百分比 probability of the Miner appearing | 百分比 | 0% |
-| Mine Cooldown | The cooldown of the Miner's Mine button | 時間 | 25s |
+| 礦工 | 礦工出現的概率 | 百分比 | 0% |
+| 挖礦冷卻時間 | 創建新通風管的冷卻時間 | 時間 | 25s |
 
 -----------------------
-## Swooper
+## 隱鬼
 ### 隊伍: 狼人陣營
 
-The Swooper is an Impostor that can temporarily turn invisible.\
-To balance the role, they can't vent.
+隱鬼是一名能夠短暫隱形的狼人角色\
+為遊戲平衡，隱鬼不能使用痛風管
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Swooper | The 百分比 probability of the Swooper appearing | 百分比 | 0% |
-| Swooper Cooldown | The cooldown of the Swooper's Swoop button | 時間 | 25s |
-| Swooper Duration | How long the Swooping lasts for | 時間 | 10s |
+| 隱鬼 | 隱鬼出現的概率 | 百分比 | 0% |
+| 隱形冷卻時間 | 隱形的冷卻時間 | 時間 | 25s |
+| 隱形維持時間 | 隱形的持續時間  | 時間 | 10s |
 
 -----------------------
-## Assassin
+## 暗殺者
 ### 隊伍: 狼人陣營
 
-The Assassin is an Impostor that can kill during meetings by guessing the role of non-Impostors.\
-If they guessed wrong, they die instead.
+暗殺者是一名能在會議中通過猜測其他人的身份然後暗殺的狼人角色\
+若猜測錯誤，暗殺者則死亡
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Assassin | The 百分比 probability of the Assassin appearing | 百分比 | 0% |
-| Assassin Kill | The 數值 of kill the Assassin can do with his ability | 數值 | 1 |
-| Assassin Guess Crewmate | Whether the Assassin can Guess "Crewmate" | 開關 | 關 |
-| Assassin Guess Neutral  | Whether the Assassin can Guess Neutral roles | 開關 | 關 |
-| Assassin Multiple Kill  | Whether the Assassin can kill more than once per meeting | 開關 | 開 |
+| 暗殺者 | 暗殺者出現的概率 | 百分比 | 0% |
+| 刺客擊殺數 | 暗殺者總共可以發動暗殺的數量 | 數值 | 1 |
+| 刺客可以猜測船員 | 暗殺者是否能夠猜測一名玩家為一般船員 | 開關 | 關 |
+| 刺客可以猜測中立職業  | 暗殺者是否能夠猜測一名玩家為中立角色 | 開關 | 關 |
+| 刺客可以在會議中殺多於一人  | 暗殺者是否能夠在一次會議內多暗殺多於一次 | 開關 | 開 |
 
 -----------------------
-## Undertaker
+## 送葬者
 ### 隊伍: 狼人陣營
 
-The Undertaker is an Impostor that can drag and drop bodies.
+送葬者是一名能夠拖動遺體的狼人角色
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Undertaker | The 百分比 probability of the Undertaker appearing | 百分比 | 0% |
-| Undertaker Drag Cooldown | The cooldown of the Undertaker Drag ability | 時間 | 25s |
+| 送葬者 | 送葬者出現的概率 | 百分比 | 0% |
+| 屍體拖移冷卻時間 | 屍體拖移冷卻時間 | 時間 | 25s |
 
 -----------------------
-## Underdog
+## 快刀狗
 ### 隊伍: 狼人陣營
 
-The Underdog is an Impostor with a prolonged kill cooldown.\
-When they are the only remaining Impostor, they will have their kill cooldown shortened.
+快刀狗是一名遊戲開始時擊殺冷卻時間較長的狼人角色\
+當快刀狗成為最後一名狼人時，快刀狗擊殺冷卻時間將會縮短
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Underdog | The 百分比 probability of the Underdog appearing | 百分比 | 0% |
+| 快刀狗 | 快刀狗出現的概率| 百分比 | 0% |
 
 -----------------------
 
