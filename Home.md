@@ -66,7 +66,7 @@
 -----------------------
 ## 戀人
 ### **隊伍: 好人陣營 或 狼人陣營**
-戀人是兩位共同進退的玩家\
+戀人是兩名共同進退的玩家\
 兩位戀人玩家會在狼人陣營和好人陣營之間隨機抽出\
 戀人的主要目標就是共同存活下來\
 如果場上只剩下三人而戀人共同存活，則戀人獲勝\
@@ -82,180 +82,178 @@
 -----------------------
 ## 警長
 ### **隊伍: 好人陣營**
-The 警長 is a Crewmate that has the ability to eliminate the Impostors using their kill button.\
-However, if they kill a Crewmate or a Neutral player they can't kill, they instead die themselves.
+警長是一名能夠使用擊殺按鈕殺死狼人的船員\
+然而若警長選擇目標為狼人或者中立陣營，警長則會自殺
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 警長 | The 百分比 probability of the 警長 appearing | 百分比 | 0% |
-| 顯示警長 | Whether everybody can see who the 警長 is | 開關 | 關 |
-| 警長誤殺船員 | Whether the other player is killed if the 警長 Misfires | 開關 | 關 |
-| 警長擊殺小丑 | Whether the 警長 is able to kill the Jester | 開關 | 關 |
-| 警長擊殺小故障 | Whether the 警長 is able to kill The Glitch | 開關 | 關 |
-| 警長擊殺縱火犯 | Whether the 警長 is able to kill the Arsonist | 開關 | 關 |
-| 警長擊殺冷卻時間 | The cooldown on the 警長's kill button | 時間 | 25s |
-| 警長能夠舉報所擊殺的目標 | Whether the 警長 is able to report their own kills | 開關 | 開 |
+| 警長 | 警長出現的概率 | 百分比 | 0% |
+| 顯示警長 |是否全部人能夠知道誰是警長 | 開關 | 關 |
+| 警長誤殺船員 | 警長誤殺船員時，船員是否死亡| 開關 | 關 |
+| 警長擊殺小丑 | 警長是否能擊殺小丑| 開關 | 關 |
+| 警長擊殺小故障 | 警長是否能擊殺小故障 | 開關 | 關 |
+| 警長擊殺縱火犯 | 警長是否能擊殺縱火犯 | 開關 | 關 |
+| 警長擊殺冷卻時間 | 警長擊殺技能的冷卻時間 | 時間 | 25s |
+| 警長能夠舉報所擊殺的目標 | 警長是否能夠舉報所擊殺的目標| 開關 | 開 |
 
 -----------------------
 ## 工程師
 ### **隊伍: 好人陣營**
-The 工程師 is a Crewmate that can fix sabotages from anywhere on the map.\
-They can use vents to get across the map easily.
+工程師能夠從任何地方修理破壞\
+並且能夠使用地圖中的通風管
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 工程師 | The 百分比 probability of the 工程師 appearing | 百分比 | 0% |
-| 修理次數 | Whether the 工程師 can fix 1 sabotage per round or per game | Round / Game | Round |
+| 工程師 | 工程師出現的概率 | 百分比 | 0% |
+| 修理次數 |工程師能夠 每輪次/每場遊戲 修理一次破壞 | 每輪次/每場遊戲 | 每輪次 |
 
 -----------------------
 ## 交換者
 ### **隊伍: 好人陣營**
-The 交換者 is a Crewmate that can swap the votes on 2 players during a meeting.\
-All the votes for the first player will instead be counted towards the second player and vice versa.
+交換者是一名能夠在會議中交換兩名玩家所得票數的船員\
+第一名玩家最後所得的票數是第二名玩家原本的票數，反之亦然
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 交換者 | The 百分比 probability of the 交換者 appearing | 百分比 | 0% |
+| 交換者 | 交換者出現的概率 | 百分比 | 0% |
 
 -----------------------
-## Investigator
+## 研究者
 ### **隊伍: 好人陣營**
-The Investigator is a Crewmate that can see the footprints of players.\
-Every footprint disappears after a set amount of 時間.
+研究者是一名能夠看見其他玩家足跡的船員\
+足跡將會隔一段時間後消失
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Investigator | The 百分比 probability of the Investigator appearing | 百分比 | 0% |
-| Footprint Size | The size of the footprint on a scale of 1 to 10 | 數值 | 4 |
-| Footprint Interval | The 時間 interval between two footprints | 時間 | 1s |
-| Footprint Duration | The amount of 時間 that the footprint stays on the ground for | 時間 | 10s |
-| Anonymous Footprint | When enabled, all footprints are grey instead of the player's colors | 開關 | 關 |
-| Footprint Vent Visible | Whether footprints near vents are shown | 開關 | 關 |
+| 研究者 | 研究者出現的概率  | 百分比 | 0% |
+| 足跡大小 |足跡大小範圍為1至10 | 數值 | 4 |
+| 足跡間隔 | 兩個足跡之間的時間間隔 | 時間 | 1s |
+| 足跡持續時間 | 足跡在地上停留的時間 | 時間 | 10s |
+|匿名足跡 | 足跡會以會灰色取代玩家顏色 | 開關 | 關 |
+| 可見通風口足跡 | 通風口附近的足跡是否顯示 | 開關 | 關 |
 
 -----------------------
-## 時間 Lord
+## 奇異博士
 ### **隊伍: 好人陣營**
-The 時間 Lord is a Crewmate that can rewind 時間 and reverse the positions of all players.\
-If enabled, any players killed during this 時間 will be revived.\
-Nothing but movements and kills are affected.\
-If enabled, the 時間 Lord can't use Vitals to make things more balanced.
-
+奇異博士可是一名能夠回朔時間以及玩家先前的位置的船員\
+如啟用設定，奇異博士可以復活在回朔期間被擊殺的玩家
+除了擊殺及玩家位置以外，其他地方則不受奇異博士影響影響
+預設設定中，奇異博士不能使用心電圖以保持遊戲平衡
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| 時間 Lord | The 百分比 probability of the 時間 Lord appearing | 百分比 | 0% |
-| Revive During Rewind | Whether the 時間 Lord revives dead players when rewinding | 開關 | 關 |
-| Rewind Duration | How far the rewind goes back in 時間 | 時間 | 3s |
-| Rewind Cooldown | The cooldown of the 時間 Lord's Rewind button | 時間 | 25s |
-| 時間 Lord can use Vitals | Whether the 時間 Lord has the ability to use Vitals | 開關 | 關 |
+| 奇異博士 | 奇異博士出現的概率 | 百分比 | 0% |
+| 回溯時復活 | 奇異博士是否能夠復活在回朔期間被擊殺的玩家 | 開關 | 關 |
+| 回溯秒數 | 總共倒退多少時間 | 時間 | 3s |
+| 回溯冷卻時間| 奇異博士技能冷卻時間 | 時間 | 25s |
+| 奇異博士能夠使用心電圖 | 奇異博士是否能夠使用心電圖 | 開關 | 關 |
 
 -----------------------
-## Medic
+## 軍醫
 ### **隊伍: 好人陣營**
-The Medic is a Crewmate that can give any player a shield that will make them immortal until the Medic dies.\
-A Shielded player cannot be Shifted into, Hacked or Killed by anyone, unless by suicide.\
-If the Medic reports a dead body, they can get a report containing clues to the Killer's identity.\
-A report can contain the 名稱 of the killer or the color 選項類型 (Darker/Lighter)
-### Colors
-- Red - Darker
-- Blue - Darker
-- Green - Darker
-- Pink - Lighter
-- Orange - Lighter
-- Yellow - Lighter
-- Black - Darker
-- White - Lighter
-- Purple - Darker
-- Brown - Darker
-- Cyan - Lighter
-- Lime - Lighter
-- Maroon - Darker
-- Rose - Lighter
-- Banana - Lighter
-- Gray - Lighter
-- Tan - Darker
-- Coral - Lighter
-- Watermelon - Darker
-- Chocolate - Darker
-- Sky Blue - Lighter
-- Beige - Darker
-- Hot Pink - Lighter
-- Turquoise - Lighter
-- Lilac - Lighter
-- Rainbow - Lighter
-- Azure - Lighter
+軍醫是一名能夠給予任意一名玩家護盾的船員，能夠防止玩家遭到交換位置、干擾或者被擊殺直至軍醫死亡\
+若果軍醫回報一條遺體，軍醫能夠得到一份驗屍報告，提供與殺手特徵相關的線索\
+驗屍報告能夠提供殺手的名字或者殺手的顏色類型 (較深/較淺)
+### 顏色類型
+- 紅色 - 較深
+- 藍色 - 較深
+- 綠色--較深
+- 粉紅色--較淺
+- 橙色--較淺
+- 黃色--較淺
+- 黑色--較深
+- 白色--較淺
+- 紫色--較深
+- 棕色--較深
+- 青色--較淺
+- 青檸色--較淺
+- 栗色--較深
+- 玫瑰色--較淺
+- 香蕉色--較淺
+- 灰色--較淺
+- 褐色--較深
+- 珊瑚色--較淺
+- 西瓜色 - 較深
+- 巧克力色 - 較深
+- 天藍色--較淺
+- 米色 - 較深
+- 粉紅色--較淺
+- 綠松石色--較淺
+- 丁香色--較淺
+- 彩虹色--較淺
+- 天藍色--較淺
 
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Medic | The 百分比 probability of the Medic appearing | 百分比 | 0% |
-| Show Shielded Player | Who should be able to see who is Shielded | Self / Medic / Self + Medic / Everyone | Self |
-| Show Medic Reports | Whether the Medic should get information when reporting a body | 開關 | 開 |
-| 時間 Where Medic Reports Will Have 名稱 | If a body has been dead for shorter than this amount, the Medic's report will contain the killer's 名稱 | 時間 | 0s |
-| 時間 Where Medic Reports Will Have Color 選項類型 | If a body has been dead for shorter than this amount, the Medic's report will have the 選項類型 of color | 時間 | 15s |
-| Who gets murder attempt indicator | Who will receive an indicator when someone tries to Shift into, Hack or Kill them | Medic / Shielded / Everyone / Nobody | Medic |
-| Shield breaks on murder attempt | Whether the Shield breaks when someone attempts to Shift into, Hack or Kill them | 開關 | 關 |
+| 軍醫 | 軍醫出現的概率 | 百分比 | 0% |
+| 顯示被護盾保護的玩家 | 誰能看見哪位玩家受到護盾保護 | 有護盾的玩家 / 軍醫 / 有護盾的玩家與軍醫 / 所有人 | 有護盾的玩家 |
+| 顯示驗屍報告 | 軍醫回報遺體時是否能夠獲得驗屍報告 | 開關 | 開 |
+| 限時內醫生舉報將顯示兇手名字 | 若果遺體死亡的時間少於設定時間，驗屍報告會顯示殺手的名字 | 時間 | 0s |
+|  限時內醫生舉報將顯示兇手顏色 | 若果遺體死亡的時間少於設定時間，驗屍報告會顯示殺手的顏色類型 | 時間 | 15s |
+| 誰會得到謀殺未遂的指示器 | 當有任何人嘗試交換位置、干擾或擊殺時，誰能得到相關的指示器 | 軍醫  / 有護盾的玩家 / 所有人 / 沒有人 | 軍醫 |
+| 謀殺未遂時護盾將破裂 | 當有任何人嘗試交換位置、干擾或擊殺時，護盾將破裂失效 | 開關 | 關 |
 
 -----------------------
-## Seer
+## 預言家
 ### **隊伍: 好人陣營**
-The Seer is a Crewmate that can reveal the roles of other players.\
-Based on settings, the Seer can find out whether a role is Good, Evil or Neutral, or they can find out the role itself.\
-A player's 名稱 will change color to their team or role.\
-If the Seer investigates someone, the Seer's 名稱 will change color to inform that player who the Seer is.
+預言家是一名能夠查驗其他玩家身份的船員\
+根據設定，預言家能夠找出玩家的陣營或者角色身份\
+被查驗的玩家名字顏色會轉變成為該玩家陣營或身份的顏色\
+若果預言家查驗一名玩家，該玩家也會得知預言家的身份
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Seer | The 百分比 probability of the Seer appearing | 百分比 | 0% |
-| Seer Cooldown | The Cooldown of the Seer's Reveal button | 時間 | 25s |
-| Info that Seer sees | Whether the Seer sees the Role or the Team of a player | Role / Team | Role |
-| Who Sees That They Are Revealed | Which roles see the Seer's identity once the Seer has seen their role | Crewmates / Impostors + Neutral / All / Nobody | Crewmates |
-| Neutrals show up as Impostors | When the Info is set to Team, Neutral roles show up as Red, like Impostors | 開關 | 關 |
+| 預言家 | 預言家出現的概率 | 百分比 | 0% |
+| 查驗冷卻時間 | 預言家技能冷卻時間 | 時間 | 25s |
+| 預言家所得資訊 | 預言家能夠查驗玩家的身份或者陣營 | 身份 / 陣營 | 身份 |
+| 誰能夠知道他們被查驗 | 什麼角色在被查驗的時候，可以看到預言家的身份 | 好人陣營 / 狼人陣營與中立陣營 / 所有人 / 沒有人 | 好人陣營 |
+| 中立陣營顯示為狼人陣營 | 所得資訊為陣營時，中立陣營將顯示為狼人陣營(紅色) | 開關 | 關 |
 
 -----------------------
-## Spy
+## 間諜
 ### **隊伍: 好人陣營**
 
-The Spy is a Crewmate that gains more information when on Admin Table and Vitals.\
-On Admin Table, the Spy can see the colors of every person on the map.\
-On Vitals, the Spy can see how long killed bodies have been dead for.
+間諜是一名使用管理室及心電圖能夠獲得額外資訊的船員\
+使用管理室時是間諜能夠在地圖上看見所有人的顏色\
+使用心電圖時間諜能夠知道遺體的死亡時間
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Spy | The 百分比 probability of the Spy appearing | 百分比 | 0% |
+| 間諜 | 間諜出現的概率| 百分比 | 0% |
 
 -----------------------
-## Snitch
+## 告密者
 ### **隊伍: 好人陣營**
 
-The Snitch is a Crewmate that can get arrows pointing towards the Impostors, once all their tasks are finished.\
-The 名稱s of the Impostors will also show up as red on their screen.\
-Based on game settings, the Snitch may not know who they are until they have one task left.\
-However, when they only have a single task left, the Impostors get an arrow pointing towards the Snitch.
+告密者一旦完成所有任務後，能夠獲得一個箭頭指向狼人陣營的玩家\
+告密者視角中狼人的名字亦會顯示成紅色\
+根據設定，直到剩下最後一個任務未解之前，告密者不會知道自己的身份\
+然而當告密者剩下最後一個任務時，狼人陣營視角中會有箭頭指向告密者
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Snitch | The 百分比 probability of the Snitch appearing | 百分比 | 0% |
-| Snitch knows who they are on Game Start | Whether the Snitch knows their role at the start of a game | 開關 | 關 |
+| 告密者 | 告密者出現的概率 | 百分比 | 0% |
+| 告密者遊戲開始時知道自己的身份 | 告密者遊戲開始時是否能夠知道自己的身份 | 開關 | 關 |
 
 -----------------------
 ## Altruist
 ### **隊伍: 好人陣營**
 
-The Altruist is a Crewmate that is capable of reviving dead players.\
-Upon finding a dead body, the Altruist can hit their revive button, risking sacrificing themselves for the revival of another player.\
-If enabled, the dead body disappears, so only they Altruist's body remains at the scene.\
-After a set period of 時間, the player will be resurrected, if the revival isn't interrupted.
+利他主義者是一位能夠復活其他玩家的船員\
+當利他主義者找到遺體時，可以犧牲自己以復活該遺體的玩家\
+根據設定，利他主義者發動技能是能夠隱藏復活玩家的遺體，只留下利他主義者的遺體在場上\
+若果復活期間不被中斷，則被復活玩家復活成功
 ### 遊戲設定
 | 名稱 | 詳細資訊 | 選項類型 | 預設值 |
 |----------|:-------------:|:------:|:------:|
-| Altruist | The 百分比 probability of the Altruist appearing | 百分比 | 0% |
-| Altruist Revive Duration | The 時間 it takes for the Altruist to revive a dead body | 時間 | 10s |
-| Target's body disappears on beginning of revive | Whether the dead body of the player the Altruist is reviving disappears upon revival | 開關 | 關 |
+| 利他主義者 | 利他主義者出現的概率 | 百分比 | 0% |
+| 復活所需時間 | 利他主義者復活一具遺體時所需時間 | 時間 | 10s |
+| 復活開始時目標遺體消失 | 利他主義者復活期間目標遺體是否消失 | 開關 | 關 |
 
 -----------------------
 # Neutral Roles
